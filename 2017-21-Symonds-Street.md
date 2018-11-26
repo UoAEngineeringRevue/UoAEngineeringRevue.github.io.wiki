@@ -12,6 +12,7 @@ When a mysterious villain threatens the students of the Engineering department, 
 * Plot Director - Leah Rayman
 * Skit Directors - Kevin Wu & Christina Zhao
 * A.V. Director - Daniel Wong
+* Dance Director - Hana Kirk
 * Musical Directors - Tom Hulland & Laurence de Burgh
 * Marketing Manager - Sen De Silva & Kevin Orense
 * Makeup & Costume Manager - Dan Kelly & Tina Sherlock
