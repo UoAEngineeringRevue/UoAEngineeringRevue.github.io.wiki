@@ -19,5 +19,5 @@ When a mysterious kidnapping interrupts her very first lecture, budding engineer
 * Makeup & Costume Manager - Tina Sherlock
 * Props Manager - Kallista Pijnaker
 * Technical Manager - Henry Scott Macdonald
-
+* Stage Manager - Leif Healy
 
