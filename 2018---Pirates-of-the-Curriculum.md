@@ -14,6 +14,7 @@ When a mysterious kidnapping interrupts her very first lecture, budding engineer
 * Skit Directors - Bridget Hall & Tanmay Mohini
 * A.V. Director - Daniel Wong
 * Assistant A.V. Director - Aaron Lamont
+* Dance Director - Victoria Kyle
 * Musical Directors - Tom Hulland & Laurence de Burgh
 * Marketing Manager - Maggie Zhang
 * Makeup & Costume Manager - Tina Sherlock
